@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "",
+  "Category": "Games",
+  "Description": "Dead Horizon - third-person zombie survival prototype",
+  "Modules": [
+    {
+      "Name": "DeadHorizon",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
